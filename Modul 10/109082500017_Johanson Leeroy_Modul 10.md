@@ -871,12 +871,10 @@ File bstree.h berisi deklarasi struktur data dan fungsi-fungsi yang digunakan un
 2. File Implementasi BST
 File implementasi BST berisi definisi dari seluruh fungsi yang telah dideklarasikan pada file header. Fungsi alokasi() digunakan untuk membuat node baru, sedangkan insertNode() digunakan untuk memasukkan data ke dalam tree berdasarkan aturan BST. Fungsi findNode() digunakan untuk mencari nilai tertentu dan menampilkan informasi mengenai posisi node tersebut, seperti parent, sibling, dan child.
 Selain itu, terdapat tiga fungsi traversal, yaitu printInorder(), printPreorder(), dan printPostorder() yang digunakan untuk menampilkan data berdasarkan urutan kunjungan node yang berbeda.
-
 Pada bagian perhitungan, terdapat tiga fungsi rekursif. Fungsi hitungJumlahNode() digunakan untuk menghitung banyaknya node dalam tree dengan menjumlahkan node saat ini dan seluruh node pada subtree kiri maupun kanan. Fungsi hitungTotalInfo() digunakan untuk menjumlahkan seluruh nilai info pada setiap node. Sementara itu, fungsi hitungKedalaman() digunakan untuk menghitung kedalaman maksimum tree dengan membandingkan hasil kedalaman subtree kiri dan kanan, kemudian mengambil nilai yang lebih besar.
 
 3. File Main BST
 File main.cpp digunakan untuk menjalankan dan menguji seluruh fungsi yang telah dibuat pada implementasi BST. Program diawali dengan membuat root kosong, kemudian memasukkan beberapa nilai menggunakan fungsi insertNode(). Setelah seluruh data dimasukkan, program menampilkan isi tree menggunakan traversal Inorder.
-
 Selanjutnya, program menguji fungsi hitungKedalaman() untuk mengetahui kedalaman tree, hitungJumlahNode() untuk menghitung jumlah node, dan hitungTotalInfo() untuk menghitung keseluruhan nilai data. Program juga menampilkan hasil traversal Preorder dan Postorder. Melalui pengujian ini, dapat diamati bagaimana proses penyimpanan data, traversal, serta perhitungan pada Binary Search Tree menggunakan rekursif.
 
 ## Kesimpulan
