@@ -1735,9 +1735,9 @@ int main() {
 
 ##### Output 1
 
-![Screenshot Output Unguided 1_1]()
+![Screenshot Output Unguided 1_1](https://github.com/Jhnsonlry/109082500017_Johanson-Leeroy_Struktur-Data/blob/main/Modul%2013/SS/1-1.png)
 
-![Screenshot Output Unguided 1_2]()
+![Screenshot Output Unguided 1_2](https://github.com/Jhnsonlry/109082500017_Johanson-Leeroy_Struktur-Data/blob/main/Modul%2013/SS/1-2.png)
 
 penjelasan unguided 1
 
@@ -2088,7 +2088,7 @@ int main()
 
 ##### Output 2
 
-![Screenshot Output Unguided 2_1]()
+![Screenshot Output Unguided 2_1](https://github.com/Jhnsonlry/109082500017_Johanson-Leeroy_Struktur-Data/blob/main/Modul%2013/SS/2-1.png)
 
 penjelasan unguided 2
 
