@@ -4,7 +4,7 @@
 
 ## Dasar Teori
 
-### A. Binary Search Tree (BST)
+### A. Multi Linked List (MLL)
 Multi Linked List (MLL) adalah salah satu struktur data yang terdiri dari beberapa linked list yang saling berhubungan. Pada MLL terdapat dua tingkatan list, yaitu list induk (parent) dan list anak (child). Setiap node induk memiliki sebuah list anak sendiri, sehingga satu data induk dapat memiliki banyak data anak yang saling terhubung di dalamnya. Contohnya adalah kategori makanan sebagai induk dan daftar menu makanan sebagai anaknya.
 
 Setiap node pada list induk memiliki tiga bagian utama, yaitu info atau isidata untuk menyimpan data, pointer next dan prev untuk menunjuk ke node induk sebelum dan sesudahnya, serta list anak yang berisi first dan last yang menunjuk ke node anak pertama dan terakhir. Sementara itu, node anak memiliki info untuk menyimpan data serta pointer next dan prev untuk menghubungkan antar node anak. Pada praktikum ini digunakan konsep Double Linked List sehingga penelusuran data dapat dilakukan dari dua arah.
@@ -799,7 +799,7 @@ File implementasi MLL berisi definisi fungsi-fungsi yang telah dideklarasikan pa
 
 Selain itu, terdapat fungsi findParentByID() dan findChildByID() untuk mencari data berdasarkan ID beserta posisinya, serta updateDataParentByID() dan updateDataChildByID() untuk mengubah data. Fungsi printStrukturMLL(), printListInduk(), dan printListAnak() digunakan untuk menampilkan isi list, sedangkan hapusListInduk() dan hapusListAnak() digunakan untuk menghapus seluruh node dan mengembalikan memorinya.
 
-### 3. Main BST
+### 3. Main MLL
 
 ```C++
 #include "mll.h"
