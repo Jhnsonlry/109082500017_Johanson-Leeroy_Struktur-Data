@@ -16,12 +16,6 @@ struct Mahasiswa
 typedef Mahasiswa infotype;
 typedef struct ElmList *address;
 
-struct KategoriMakanan
-{
-    string idKategori;
-    string namaKategori;
-};
-
 struct ElmList
 {
     infotype info;
